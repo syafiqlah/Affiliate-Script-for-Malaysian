@@ -13,7 +13,7 @@ Thank you for wanting to contribute! 🎉
 
 ```bash
 # 1. Fork & clone
-git clone https://github.com/YOUR_USERNAME/skim-cepat-kaya.git
+git clone https://github.com/syafiqlah/Affiliate-Script-for-Malaysian.git
 cd skim-cepat-kaya
 
 # 2. Install deps
