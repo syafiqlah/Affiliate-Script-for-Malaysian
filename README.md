@@ -32,7 +32,7 @@ Built for Malaysian affiliate marketers who want to post like a real person, not
 ### 1. Clone & Install
 ```bash
 git clone https://github.com/syafiqlah/Affiliate-Script-for-Malaysian.git
-cd skim-cepat-kaya
+cd Affiliate-Script-for-Malaysian
 npm install
 ```
 

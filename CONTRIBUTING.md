@@ -14,7 +14,7 @@ Thank you for wanting to contribute! 🎉
 ```bash
 # 1. Fork & clone
 git clone https://github.com/syafiqlah/Affiliate-Script-for-Malaysian.git
-cd skim-cepat-kaya
+cd Affiliate-Script-for-Malaysian
 
 # 2. Install deps
 npm install
